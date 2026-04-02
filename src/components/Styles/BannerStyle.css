@@ -1,0 +1,149 @@
+.hero-banner {
+  width: 100%;
+  padding: 80px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+    height: 400px;
+  background: linear-gradient(120deg, #9c2cdd, #5143ca, #0b70db);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* LEFT SECTION */
+.hero-left {
+  width: 45%;
+}
+
+.limited-offer {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 12px;
+  display: inline-block;
+  margin-bottom: 18px;
+  backdrop-filter: blur(6px);
+}
+
+.hero-title {
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-sub {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.highlight {
+  color: #ffe600;
+  font-weight: 700;
+}
+
+.hero-features .feature-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin: 8px 0;
+  font-size: 14px;
+  width: 75%;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+.shop-btn {
+  padding: 12px 25px;
+  background: #ffffff;
+  color: #5d09ff;
+  border-radius: 30px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+.view-btn {
+  padding: 12px 25px;
+  background: transparent;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* STATS */
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+}
+.stat h3 {
+  margin: 0;
+  font-size: 22px;
+}
+.stat p {
+  margin: 0;
+  opacity: 0.7;
+  font-size: 13px;
+}
+
+/* RIGHT IMAGE SECTION */
+.hero-right {
+  width: 45%;
+}
+
+.hero-image-box {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 18px;
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  position: relative;
+  box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.25);
+}
+
+.hero-image-box img {
+  width: 80%;
+  height: 250px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* FLOATING TAGS */
+.tag-1,
+.tag-2 {
+  position: absolute;
+  background: white;
+  color: black;
+  border-radius: 14px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+}
+
+.tag-1 {
+  top: 30px;
+  left: -40px;
+}
+.tag-2 {
+  bottom: 40px;
+  right: -35px;
+}
+
+/* DISCOUNT CIRCLE */
+
+.discount-badge {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  background: #ffbf00;
+  color: #000;
+  padding: 20px 28px;
+  border-radius: 50%;
+  font-weight: bold;
+}
